@@ -1,0 +1,9 @@
+{
+  "input_dir": "input_dir",
+  "out_dir":"handles",
+  "group_by": ["TARGET_DOC_ID","desc"],         
+  "agg": {
+    "CREDIT_AMOUNT": "sum",
+    "DEBIT_AMOUNT": "sum"
+  }
+}
